@@ -1,0 +1,13 @@
+# Dependencias para risk_manager_apex.py, motor_ejecucion_tradovate.py
+# y backtest_engine.py.
+#
+# Instalación:
+#   pip install -r requirements.txt --break-system-packages
+#
+# (usar --break-system-packages solo en entornos gestionados por el
+# sistema; en un entorno virtual dedicado no es necesario)
+
+requests>=2.33.1     # Cliente HTTP para la API REST de Tradovate
+pandas>=3.0.2        # Manejo de series de datos OHLC en el backtester
+numpy>=2.4.4         # Generación de datos sintéticos en el ejemplo de backtest
+async-rithmic>=1.6.3 # Cliente asíncrono para la API Protocol Buffer de Rithmic (entorno de pruebas)
